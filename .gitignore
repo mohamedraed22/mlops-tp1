@@ -9,4 +9,4 @@ mlruns/
 mlflow.db
 .env
 .env.*
-"@ | Set-Content -Encoding ascii .gitignore
+"@ | Set-Content -Encoding ascii .gitignoremodel/
