@@ -1,12 +1,11 @@
-@"
 .venv/
 venv/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+model/
 model.pkl
 mlruns/
 mlflow.db
 .env
 .env.*
-"@ | Set-Content -Encoding ascii .gitignoremodel/
