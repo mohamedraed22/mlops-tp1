@@ -6,6 +6,7 @@ __pycache__/
 *.pyc
 model.pkl
 mlruns/
+model/
 mlflow.db
 .env
 .env.*
